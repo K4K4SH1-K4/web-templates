@@ -4,10 +4,22 @@
    #2196F3
    #0D47A1
 */
-
-
+:root{
+    font-size: 0.75em;
+}
+@media (min-width: 800px){
+    :root{
+        font-size: 0.875em ;
+    }
+}
+@media (min-width: 1200px){
+    :root{
+        font-size: 1em;
+    }
+}
 body {
  background-image: linear-gradient(to right,#0D47A1,#2196F3);
+ font-family: cursive;
 }
 
 #fade{
@@ -35,6 +47,7 @@ body {
     margin-left: 40px;
 }
 .nav{
+    font-size: 1rem;
     margin-top: 30px;
     list-style: none;
     padding-left: 0;
@@ -49,23 +62,65 @@ body {
 .nav a{
     color: white;
     /* background-image: linear-gradient(to right,#0D47A1, #2196f3); */
-    padding: 8px;
+    padding: 0.67em;
     text-decoration: none;
 }
 
 .nav .active{
     border: 1px solid white;
-    border-radius: 15px;
+    border-radius: 1.25em;
 }
 .footer{
     text-align: center;
     color: white;
-    padding: 20px;
+    font-size: 1rem;
+    padding: 2em;
+    margin-top: 2.5em;
+    border-radius: 1em;
     background-color:#90CAF9;
 }
 .footer a{
     color: inherit;
     text-decoration: underline;
 }
-    
+#em-sample{
+    background-color: whitesmoke;
+    font-weight: bolder;
+    font-size: 1rem;
+    padding: 1em;
+    border-radius: 1em;
+    margin-bottom: 2.5em;
+}
 
+.box{
+    font-size: 1rem;
+    background-color: whitesmoke;
+    padding: 1em;
+    border-radius: 1em;
+}
+.box-small{
+    font-size: 1.17em;
+}
+.box-large{
+    font-size: 1.67em;
+}
+.slogan{
+    font-size: 1rem;
+    padding: 1.2em;
+}
+.panel{
+    font-size: 1rem;
+    padding: 1em;
+    border-radius: 0.5em;
+    border: 1px solid #999;
+    
+}
+.panel > h2{
+    margin-top: 0; 
+    font-size: 0.8em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.panel .large{
+    font-size: 1.2em;
+}
