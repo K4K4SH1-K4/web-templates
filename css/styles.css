@@ -1,45 +1,44 @@
-/* Colors */
-/* #E3F2FD
-   #90CAF9
-   #2196F3
-   #0D47A1
-*/
+
 :root{
-    font-size: 0.75em;
+    font-size: calc(0.875em + 1vw);
+    box-sizing:border-box;
+    --cream-color: rgb(237, 247, 189);
+    --green-color-complement: rgb(133, 199, 154);
+    --teal-color:rgb(78, 141, 156);
+    --deep-blue-color: rgb(18, 52, 88);
+
 }
-@media (min-width: 800px){
-    :root{
-        font-size: 0.875em ;
-    }
-}
-@media (min-width: 1200px){
-    :root{
-        font-size: 1em;
-    }
-}
-body {
- background-image: linear-gradient(to right,#0D47A1,#2196F3);
- font-family: cursive;
+::before,
+::after{
+    box-sizing:inherit;
 }
 
-#fade{
-    height: 200px;
-    width: 400px;
-    position: absolute;
-    top: 300px;
-    left: 300px;
-    background-color: whitesmoke;
+body {
+    background-image: url(../assests/toys_bg.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:center center;
+    min-height: 100vh;
+    margin:0;
+    background-attachment: fixed; 
+    font-family: cursive;
+
 }
-#img-cover img{
-    position: relative;
-    bottom: 20px;
+.glass-practice{
+    font-size: 1rem;
+    margin: 5em;
+    width: 10em;
+    height: 10em;
+    background: rgba(133, 199, 154,0.4);
+    backdrop-filter: blur(10px) saturate(180%);
+    -webkit-backdrop-filter:blur(10px);
+    border-top: 1px solid rgba(18, 52, 88,0.4);
+    border-left: 1px solid rgba(18, 52, 88,0.3);
+    border-radius: 0.5em;
+    box-shadow: 4px 6px 20px rgba(0,0,0, 0.5);
 }
-#gradient-box{
-    height: 200px;
-    width: 400px;
-    position: absolute;
-    background-image: linear-gradient(to right, white, blue);
-}
+
+
 /* Dashboard style */
 #page-title{
     margin-bottom: 10px;
@@ -47,13 +46,16 @@ body {
     margin-left: 40px;
 }
 .nav{
+    background-color: #0D47A1;
+    padding: 0.8em;
     font-size: 1rem;
     margin-top: 30px;
     list-style: none;
     padding-left: 0;
     text-align: right;
-    margin-right: 40px;
+    border-radius: 0.5em;
 }
+
 .nav li{
     display: inline-block;
     margin: 4px;
@@ -71,6 +73,7 @@ body {
     border-radius: 1.25em;
 }
 .footer{
+
     text-align: center;
     color: white;
     font-size: 1rem;
@@ -122,5 +125,11 @@ body {
     text-transform: uppercase;
 }
 .panel .large{
-    font-size: 1.2em;
+    font-size: 2vw;
+}
+.square{
+    margin-top: 20px;
+    width: 50vmin;
+    height: 25vmin;
+    background-color: whitesmoke;
 }

@@ -1,0 +1,9 @@
+.canvas-div{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+}
+#canvasOne{
+    width: 500;
+    height: 300;
+}
